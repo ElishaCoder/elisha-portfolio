@@ -1,8 +1,36 @@
 body {
     font-family: Arial, sans-serif;
-    max-width: 900px;
-    margin: auto;
-    padding: 40px;
+    background-color: #FFF9F7;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 70px;
+}
+
+nav h2 {
+    color: #D98997;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333333;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #D98997;
 }
 
 h1 {
